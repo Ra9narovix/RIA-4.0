@@ -1,0 +1,21 @@
+---
+title: "Big Data Operations for Plants"
+date: "2026-02-25"
+excerpt: "Lakehouse patterns, batch vs stream, and keeping analytics costs predictable."
+category: "Big Data"
+author: "RIA Editorial"
+---
+
+Industrial **big data** is often many small streams: vibration, temperatures, and batch IDs that must join cleanly.
+
+## Cost control
+
+- Partition by date and line
+- Compress cold tiers
+- Pre-aggregate KPIs for dashboards; keep raw for investigations
+
+```text
+Raw → Bronze → Silver (cleansed) → Gold (KPIs)
+```
+
+This keeps analysts fast without paying to scan everything every time.

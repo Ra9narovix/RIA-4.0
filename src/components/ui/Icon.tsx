@@ -1,13 +1,54 @@
-export function FactoryIcon() {
-  return (
-    <svg
-      className="w-6 h-6 text-primary"
-      fill="none"
-      stroke="currentColor"
-      strokeWidth={1.5}
-      viewBox="0 0 24 24"
-    >
-      <path d="M3 21h18V9l-6 4V9l-6 4V9L3 13z" />
-    </svg>
-  );
-}
+export {
+  Factory,
+  Cpu,
+  BarChart3,
+  Activity,
+  Shield,
+  Zap,
+  Globe,
+  Users,
+  CheckCircle,
+  ArrowRight,
+  ArrowLeft,
+  ChevronDown,
+  ChevronLeft,
+  ChevronRight,
+  Menu,
+  X,
+  Mail,
+  Phone,
+  MapPin,
+  Clock,
+  Star,
+  Quote,
+  Play,
+  Pause,
+  Monitor,
+  Database,
+  Scan,
+  FileText,
+  Settings,
+  Truck,
+  Heart,
+  Car,
+  Wheat,
+  BatteryCharging,
+  Boxes,
+  Target,
+  TrendingUp,
+  Layers,
+  Eye,
+  Rocket,
+  Award,
+  Calendar,
+  Send,
+  Download,
+  ExternalLink,
+  Linkedin,
+  Twitter,
+  Github,
+  Sparkles,
+} from "lucide-react";
+
+// Re-export LucideProps type for use in components
+export type { LucideProps } from "lucide-react";
